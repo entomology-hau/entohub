@@ -1,7 +1,45 @@
 {
-  "updatedAt": "2026-12-01T23:53:28Z",
-  "lastSuccessfulUpdate": "2026-12-01T23:53:28Z",
+  "updatedAt": "2026-12-03T05:02:33Z",
+  "lastSuccessfulUpdate": "2026-12-03T05:02:33Z",
   "items": [
+    {
+      "id": "auto-d26eefb66cc3f470",
+      "kind": "news",
+      "title": "UK biodiversity indicators: conservation effort rises, but wildlife recovery remains elusive",
+      "url": "https://www.buglife.org.uk/news/uk-biodiversity-indicators-conservation-effort-rises-but-wildlife-recovery-remains-elusive",
+      "source": "Buglife",
+      "sourceId": "buglife",
+      "published": "2026-12-03",
+      "areas": [
+        "Ecology & conservation",
+        "Taxonomy & biodiversity recording"
+      ],
+      "region": "uk",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2
+    },
+    {
+      "id": "auto-4ac8dbb5d8e2d423",
+      "kind": "research",
+      "title": "Revising the classification of the Melectini ( Hymenoptera: Apidae ) in light of phylogenomic evidence, with a key to the genera",
+      "url": "https://doi.org/10.1111/syen.70082",
+      "source": "Systematic Entomology",
+      "sourceId": "systematic-entomology",
+      "published": "2026-12-02",
+      "areas": [
+        "Taxonomy & biodiversity recording"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/syen.70082"
+    },
     {
       "id": "auto-5bef176a6d0ac5b6",
       "kind": "news",
@@ -19,6 +57,44 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2
+    },
+    {
+      "id": "auto-c300648ee1cc082f",
+      "kind": "research",
+      "title": "Resource‐dependent reorganization of host transcriptional architecture during viral challenge",
+      "url": "https://doi.org/10.1111/phen.70075",
+      "source": "Physiological Entomology",
+      "sourceId": "physiological-entomology",
+      "published": "2026-12-01",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/phen.70075"
+    },
+    {
+      "id": "auto-f18d7405deb86cbf",
+      "kind": "research",
+      "title": "A phylogenomic and temporal framework for Nerioidea (Diptera: Schizophora): Resolving family‐level relationships and the timing of post‐Cretaceous diversification",
+      "url": "https://doi.org/10.1111/syen.70086",
+      "source": "Systematic Entomology",
+      "sourceId": "systematic-entomology",
+      "published": "2026-12-01",
+      "areas": [
+        "Taxonomy & biodiversity recording"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/syen.70086"
     },
     {
       "id": "auto-26561351775c6653",
@@ -269,25 +345,6 @@
       "doi": "10.1111/1744-7917.70401"
     },
     {
-      "id": "auto-9876b28a144b87e2",
-      "kind": "research",
-      "title": "RETRACTION : Impact of Short‐ and Long‐Duration Thermal Stress on Antioxidant Enzyme Activity in Parthenium Beetles",
-      "url": "https://doi.org/10.1111/phen.70076",
-      "source": "Physiological Entomology",
-      "sourceId": "physiological-entomology",
-      "published": "2026-11-26",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/phen.70076"
-    },
-    {
       "id": "auto-0d0bb63471aef8a7",
       "kind": "research",
       "title": "Obituary: Prof. Dr. Josef “Sepp” Settele (1961–2026)",
@@ -324,6 +381,25 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1002/ps.71531"
+    },
+    {
+      "id": "auto-9876b28a144b87e2",
+      "kind": "research",
+      "title": "RETRACTION : Impact of Short‐ and Long‐Duration Thermal Stress on Antioxidant Enzyme Activity in Parthenium Beetles",
+      "url": "https://doi.org/10.1111/phen.70076",
+      "source": "Physiological Entomology",
+      "sourceId": "physiological-entomology",
+      "published": "2026-11-26",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/phen.70076"
     },
     {
       "id": "auto-9e09298d033898bd",
@@ -1201,25 +1277,6 @@
       "contentChecksVersion": 2
     },
     {
-      "id": "auto-2c895551897fb07a",
-      "kind": "research",
-      "title": "Exploring the historical biogeography of diving beetles (Coleoptera: Adephaga: Dytiscidae) and the determinants of their biogeographic range size",
-      "url": "https://doi.org/10.1111/syen.70076",
-      "source": "Systematic Entomology",
-      "sourceId": "systematic-entomology",
-      "published": "2026-11-10",
-      "areas": [
-        "Taxonomy & biodiversity recording"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/syen.70076"
-    },
-    {
       "id": "auto-52f6ec465e186327",
       "kind": "research",
       "title": "Issue Information",
@@ -1238,6 +1295,25 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/icad.70160"
+    },
+    {
+      "id": "auto-2c895551897fb07a",
+      "kind": "research",
+      "title": "Exploring the historical biogeography of diving beetles (Coleoptera: Adephaga: Dytiscidae) and the determinants of their biogeographic range size",
+      "url": "https://doi.org/10.1111/syen.70076",
+      "source": "Systematic Entomology",
+      "sourceId": "systematic-entomology",
+      "published": "2026-11-10",
+      "areas": [
+        "Taxonomy & biodiversity recording"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/syen.70076"
     },
     {
       "id": "auto-631248e628ee7eb9",
@@ -1376,25 +1452,6 @@
       "doi": "10.1093/jme/tjag168"
     },
     {
-      "id": "auto-243d74592bda7197",
-      "kind": "research",
-      "title": "Using highly variable exons to assess phylogenetic relationships among species of Anastrepha Schiner (Diptera: Tephritidae)",
-      "url": "https://doi.org/10.1111/syen.70077",
-      "source": "Systematic Entomology",
-      "sourceId": "systematic-entomology",
-      "published": "2026-11-06",
-      "areas": [
-        "Taxonomy & biodiversity recording"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/syen.70077"
-    },
-    {
       "id": "auto-cf57f0fcc281cc6f",
       "kind": "research",
       "title": "Field video recording reveals how temperature and season influence Culex quinquefasciatus (Diptera: Culicidae) oviposition activity",
@@ -1529,25 +1586,6 @@
       "doi": "10.1093/isd/ixag045"
     },
     {
-      "id": "auto-c538fd244b1933e9",
-      "kind": "research",
-      "title": "Issue Information",
-      "url": "https://doi.org/10.1111/phen.70074",
-      "source": "Physiological Entomology",
-      "sourceId": "physiological-entomology",
-      "published": "2026-11-05",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/phen.70074"
-    },
-    {
       "id": "auto-dc5d07c8ba13a313",
       "kind": "research",
       "title": "Thermal stress reduces dung burial, brood production, and the development of dung beetles: a challenge for climate resilience",
@@ -1587,10 +1625,10 @@
       "doi": "10.1093/isd/ixag051"
     },
     {
-      "id": "auto-5bde3d66e4f5519e",
+      "id": "auto-c538fd244b1933e9",
       "kind": "research",
-      "title": "Special collection: Environmental regulation of insect development",
-      "url": "https://doi.org/10.1111/phen.70071",
+      "title": "Issue Information",
+      "url": "https://doi.org/10.1111/phen.70074",
       "source": "Physiological Entomology",
       "sourceId": "physiological-entomology",
       "published": "2026-11-05",
@@ -1603,7 +1641,7 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1111/phen.70071"
+      "doi": "10.1111/phen.70074"
     },
     {
       "id": "auto-3814f4b5a4a5673f",
@@ -1642,6 +1680,25 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1093/ee/nvag110"
+    },
+    {
+      "id": "auto-5bde3d66e4f5519e",
+      "kind": "research",
+      "title": "Special collection: Environmental regulation of insect development",
+      "url": "https://doi.org/10.1111/phen.70071",
+      "source": "Physiological Entomology",
+      "sourceId": "physiological-entomology",
+      "published": "2026-11-05",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/phen.70071"
     },
     {
       "id": "auto-81a483ca000eb432",
@@ -1699,25 +1756,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/icad.70162"
-    },
-    {
-      "id": "auto-2930a236cc3236fc",
-      "kind": "research",
-      "title": "A phylogenetic framework of Cimicoidea ( Hemiptera: Heteroptera ) with new tribal classification and evolutionary insights into flower bugs",
-      "url": "https://doi.org/10.1111/syen.70074",
-      "source": "Systematic Entomology",
-      "sourceId": "systematic-entomology",
-      "published": "2026-11-05",
-      "areas": [
-        "Taxonomy & biodiversity recording"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/syen.70074"
     },
     {
       "id": "auto-abc4feae894c2ea7",
@@ -1889,25 +1927,6 @@
       "contentChecksVersion": 2
     },
     {
-      "id": "auto-28a29c42d9ccbe2e",
-      "kind": "research",
-      "title": "Thermal tolerance characteristics of larvae of the Magellanic intertidal midge, Telmatogeton magellanicus (Diptera: Chironomidae)",
-      "url": "https://doi.org/10.1111/phen.70070",
-      "source": "Physiological Entomology",
-      "sourceId": "physiological-entomology",
-      "published": "2026-10-30",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/phen.70070"
-    },
-    {
       "id": "auto-e1f1aa01047242cf",
       "kind": "news",
       "title": "SOVE Winners 2026",
@@ -1962,25 +1981,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/afe.70094"
-    },
-    {
-      "id": "auto-d1a62845955201f9",
-      "kind": "news",
-      "title": "Rare Shrill Carder Bee to benefit from restoration project at Canvey Wick in Essex",
-      "url": "https://www.buglife.org.uk/news/rare-shrill-carder-bee-to-benefit-from-restoration-project-at-canvey-wick-in-essex",
-      "source": "Buglife",
-      "sourceId": "buglife",
-      "published": "2026-10-27",
-      "areas": [
-        "Ecology & conservation",
-        "Pollination & beneficial insects"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2
     },
     {
       "id": "auto-3f69a33652e56249",
@@ -2536,8 +2536,8 @@
       "url": "https://www.buglife.org.uk/news/feed/",
       "homepage": "https://www.buglife.org.uk/news/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 9
     },
     {
@@ -2546,8 +2546,8 @@
       "url": "https://www.bumblebeeconservation.org/feed/",
       "homepage": "https://www.bumblebeeconservation.org/what-we-do/news/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 10
     },
     {
@@ -2556,7 +2556,7 @@
       "url": "https://blog.cabi.org/feed/",
       "homepage": "https://blog.cabi.org/",
       "status": "error",
-      "lastAttempt": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
       "lastSuccess": "2026-11-08T11:56:53Z",
       "count": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2567,8 +2567,8 @@
       "url": "https://entomologytoday.org/feed/",
       "homepage": "https://entomologytoday.org/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 10
     },
     {
@@ -2577,7 +2577,7 @@
       "url": "https://blog.plantwise.org/feed/",
       "homepage": "https://blog.plantwise.org/",
       "status": "cached",
-      "lastAttempt": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
       "lastSuccess": "2026-11-08T11:56:53Z",
       "count": 1,
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2588,8 +2588,8 @@
       "url": "https://www.royensoc.co.uk/feed/",
       "homepage": "https://www.royensoc.co.uk/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 10
     },
     {
@@ -2598,8 +2598,8 @@
       "url": "https://appliedecologistsblog.com/feed/",
       "homepage": "https://appliedecologistsblog.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 1
     },
     {
@@ -2608,8 +2608,8 @@
       "url": "https://xerces.org/rss.xml",
       "homepage": "https://xerces.org/",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 6
     },
     {
@@ -2618,19 +2618,20 @@
       "url": "https://api.crossref.org/journals/1461-9563/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/14619563",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
-      "count": 22
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
+      "count": 21
     },
     {
       "id": "biocontrol",
       "name": "BioControl",
       "url": "https://api.crossref.org/journals/1573-8248/works",
       "homepage": "https://link.springer.com/journal/10526",
-      "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-03T05:02:33Z",
       "lastSuccess": "2026-12-01T23:53:28Z",
-      "count": 12
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "biological-control",
@@ -2638,8 +2639,8 @@
       "url": "https://api.crossref.org/journals/1049-9644/works",
       "homepage": "https://www.sciencedirect.com/journal/biological-control",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 0
     },
     {
@@ -2648,8 +2649,8 @@
       "url": "https://api.crossref.org/journals/1365-2311/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652311",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 35
     },
     {
@@ -2658,8 +2659,8 @@
       "url": "https://api.crossref.org/journals/1938-2936/works",
       "homepage": "https://academic.oup.com/ee",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 34
     },
     {
@@ -2667,20 +2668,22 @@
       "name": "Insect Conservation and Diversity",
       "url": "https://api.crossref.org/journals/1752-4598/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/17524598",
-      "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-03T05:02:33Z",
       "lastSuccess": "2026-12-01T23:53:28Z",
-      "count": 35
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "insect-molecular-biology",
       "name": "Insect Molecular Biology",
       "url": "https://api.crossref.org/journals/1365-2583/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652583",
-      "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-03T05:02:33Z",
       "lastSuccess": "2026-12-01T23:53:28Z",
-      "count": 19
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "insect-science",
@@ -2688,8 +2691,8 @@
       "url": "https://api.crossref.org/journals/1744-7917/works",
       "homepage": "https://onlinelibrary.wiley.com/journal/17447917",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 35
     },
     {
@@ -2698,8 +2701,8 @@
       "url": "https://api.crossref.org/journals/2399-3421/works",
       "homepage": "https://academic.oup.com/isd",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 20
     },
     {
@@ -2707,11 +2710,10 @@
       "name": "Journal of Economic Entomology",
       "url": "https://api.crossref.org/journals/1938-291X/works",
       "homepage": "https://academic.oup.com/jee",
-      "status": "cached",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-11-30T16:56:39Z",
-      "count": 6,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
+      "count": 35
     },
     {
       "id": "journal-insect-conservation",
@@ -2719,8 +2721,8 @@
       "url": "https://api.crossref.org/journals/1572-9753/works",
       "homepage": "https://link.springer.com/journal/10841",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 35
     },
     {
@@ -2729,8 +2731,8 @@
       "url": "https://api.crossref.org/journals/1938-2928/works",
       "homepage": "https://academic.oup.com/jme",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 35
     },
     {
@@ -2739,8 +2741,8 @@
       "url": "https://api.crossref.org/journals/1365-2915/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652915",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 35
     },
     {
@@ -2748,10 +2750,11 @@
       "name": "Pest Management Science",
       "url": "https://api.crossref.org/journals/1526-4998/works",
       "homepage": "https://scijournals.onlinelibrary.wiley.com/journal/15264998",
-      "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-03T05:02:33Z",
       "lastSuccess": "2026-12-01T23:53:28Z",
-      "count": 7
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "physiological-entomology",
@@ -2759,8 +2762,8 @@
       "url": "https://api.crossref.org/journals/1365-3032/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13653032",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
       "count": 14
     },
     {
@@ -2769,9 +2772,9 @@
       "url": "https://api.crossref.org/journals/1365-3113/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13653113",
       "status": "ok",
-      "lastAttempt": "2026-12-01T23:53:28Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
-      "count": 10
+      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastSuccess": "2026-12-03T05:02:33Z",
+      "count": 12
     }
   ]
 }
