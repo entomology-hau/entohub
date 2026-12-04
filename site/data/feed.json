@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T05:02:33Z",
-  "lastSuccessfulUpdate": "2026-12-03T05:02:33Z",
+  "updatedAt": "2026-12-04T05:58:04Z",
+  "lastSuccessfulUpdate": "2026-12-04T05:58:04Z",
   "items": [
     {
       "id": "auto-d26eefb66cc3f470",
@@ -20,6 +20,43 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2
+    },
+    {
+      "id": "auto-24acce9813716a48",
+      "kind": "news",
+      "title": "Across Lava Fields, in Search of Galápagos’ Hidden Wasps",
+      "url": "https://entomologytoday.org/2026/12/03/galapagos-hidden-wasps-hymenoptera-biodiversity",
+      "source": "Entomology Today · Entomological Society of America",
+      "sourceId": "entomology-today",
+      "published": "2026-12-03",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2
+    },
+    {
+      "id": "auto-61d4b23a53e7daf1",
+      "kind": "research",
+      "title": "Distribution patterns of Ophelimus maskelli and Ophelimus mediterraneus and parasitism by Closterocerus chamaeleon (Hymenoptera: Eulophidae) on different Eucalyptus spp. and hybrid clones",
+      "url": "https://doi.org/10.1111/afe.70097",
+      "source": "Agricultural and Forest Entomology",
+      "sourceId": "agricultural-forest-entomology",
+      "published": "2026-12-02",
+      "areas": [
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/afe.70097"
     },
     {
       "id": "auto-4ac8dbb5d8e2d423",
@@ -97,24 +134,6 @@
       "doi": "10.1111/syen.70086"
     },
     {
-      "id": "auto-26561351775c6653",
-      "kind": "news",
-      "title": "How a Pest Outbreak Turned a Biology Student Into an Entomologist",
-      "url": "https://entomologytoday.org/2026/11/30/pest-outbreak-biology-student-entomologist-mandeep-tayal-standout-early-career-professional",
-      "source": "Entomology Today · Entomological Society of America",
-      "sourceId": "entomology-today",
-      "published": "2026-11-30",
-      "areas": [
-        "Crop protection & IPM"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2
-    },
-    {
       "id": "auto-e5cfd30bea953c67",
       "kind": "research",
       "title": "First detection of West Nile virus RNA in a mosquito pool in Poland: Molecular evidence of continued Lineage 2 circulation in Central Europe",
@@ -133,6 +152,24 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/mve.70146"
+    },
+    {
+      "id": "auto-26561351775c6653",
+      "kind": "news",
+      "title": "How a Pest Outbreak Turned a Biology Student Into an Entomologist",
+      "url": "https://entomologytoday.org/2026/11/30/pest-outbreak-biology-student-entomologist-mandeep-tayal-standout-early-career-professional",
+      "source": "Entomology Today · Entomological Society of America",
+      "sourceId": "entomology-today",
+      "published": "2026-11-30",
+      "areas": [
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2
     },
     {
       "id": "auto-fa3cbbb216b6f43d",
@@ -287,26 +324,6 @@
       "doi": "10.1111/een.70175"
     },
     {
-      "id": "auto-0b598ee55b9c37a5",
-      "kind": "research",
-      "title": "Syrphidae (Insecta: Diptera) as biological control agents: Do adult communities reflect the immature communities of predatory hoverflies?",
-      "url": "https://doi.org/10.1111/afe.70099",
-      "source": "Agricultural and Forest Entomology",
-      "sourceId": "agricultural-forest-entomology",
-      "published": "2026-11-26",
-      "areas": [
-        "Biological control",
-        "Pollination & beneficial insects"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/afe.70099"
-    },
-    {
       "id": "auto-231f11e3453102fb",
       "kind": "research",
       "title": "DcPIPLCε1 is required for the fecundity improvement of Diaphorina citri induced by Candidatus Liberibacter asiaticus",
@@ -343,6 +360,26 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/1744-7917.70401"
+    },
+    {
+      "id": "auto-0b598ee55b9c37a5",
+      "kind": "research",
+      "title": "Syrphidae (Insecta: Diptera) as biological control agents: Do adult communities reflect the immature communities of predatory hoverflies?",
+      "url": "https://doi.org/10.1111/afe.70099",
+      "source": "Agricultural and Forest Entomology",
+      "sourceId": "agricultural-forest-entomology",
+      "published": "2026-11-26",
+      "areas": [
+        "Biological control",
+        "Pollination & beneficial insects"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/afe.70099"
     },
     {
       "id": "auto-0d0bb63471aef8a7",
@@ -517,6 +554,25 @@
       "doi": "10.1093/jee/toag349"
     },
     {
+      "id": "auto-a4b114bb75005bd8",
+      "kind": "research",
+      "title": "An interrupted development model and web application for predicting timing of Megachile rotundata emergence for synchronization with peak floral bloom",
+      "url": "https://doi.org/10.1093/jee/toag351",
+      "source": "Journal of Economic Entomology",
+      "sourceId": "journal-economic-entomology",
+      "published": "2026-11-24",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1093/jee/toag351"
+    },
+    {
       "id": "auto-12702ba4f445f7af",
       "kind": "research",
       "title": "Landscape context and management intensity influence arthropods, herbivory and yield in maize and milpa agroecosystems",
@@ -537,25 +593,6 @@
       "doi": "10.1111/afe.70096"
     },
     {
-      "id": "auto-a4b114bb75005bd8",
-      "kind": "research",
-      "title": "An interrupted development model and web application for predicting timing of Megachile rotundata emergence for synchronization with peak floral bloom",
-      "url": "https://doi.org/10.1093/jee/toag351",
-      "source": "Journal of Economic Entomology",
-      "sourceId": "journal-economic-entomology",
-      "published": "2026-11-24",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1093/jee/toag351"
-    },
-    {
       "id": "auto-bd0ed3fe0156d591",
       "kind": "news",
       "title": "New report on the threat of INNS to UK Pollinators",
@@ -567,24 +604,6 @@
         "Pollination & beneficial insects"
       ],
       "region": "uk",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2
-    },
-    {
-      "id": "auto-bfec846cb3aab253",
-      "kind": "news",
-      "title": "From New Variant to New Species: Unraveling the Mystery of the Pasture Mealybug",
-      "url": "https://entomologytoday.org/2026/11/23/new-species-unraveling-mystery-pasture-mealybug-heliococcus-novovillei",
-      "source": "Entomology Today · Entomological Society of America",
-      "sourceId": "entomology-today",
-      "published": "2026-11-23",
-      "areas": [
-        "Taxonomy & biodiversity recording"
-      ],
-      "region": "global",
       "curated": false,
       "summary": "",
       "why": "",
@@ -609,6 +628,24 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/1744-7917.70396"
+    },
+    {
+      "id": "auto-bfec846cb3aab253",
+      "kind": "news",
+      "title": "From New Variant to New Species: Unraveling the Mystery of the Pasture Mealybug",
+      "url": "https://entomologytoday.org/2026/11/23/new-species-unraveling-mystery-pasture-mealybug-heliococcus-novovillei",
+      "source": "Entomology Today · Entomological Society of America",
+      "sourceId": "entomology-today",
+      "published": "2026-11-23",
+      "areas": [
+        "Taxonomy & biodiversity recording"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2
     },
     {
       "id": "auto-2083294f55cab5ea",
@@ -1490,6 +1527,25 @@
       "doi": "10.1093/jme/tjag179"
     },
     {
+      "id": "auto-243d74592bda7197",
+      "kind": "research",
+      "title": "Using highly variable exons to assess phylogenetic relationships among species of Anastrepha Schiner (Diptera: Tephritidae)",
+      "url": "https://doi.org/10.1111/syen.70077",
+      "source": "Systematic Entomology",
+      "sourceId": "systematic-entomology",
+      "published": "2026-11-06",
+      "areas": [
+        "Taxonomy & biodiversity recording"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/syen.70077"
+    },
+    {
       "id": "auto-efb1f0de3d45732d",
       "kind": "research",
       "title": "Caste-specific developmental and allometric responses to sulfoxaflor in a bumblebee",
@@ -1567,14 +1623,15 @@
       "doi": "10.1093/ee/nvag120"
     },
     {
-      "id": "auto-675a9d05644dd78f",
+      "id": "auto-9bdd7c72eed4a60a",
       "kind": "research",
-      "title": "Micro-CT supports morphological and putative functional transformation of silk glands in Manduca sexta",
-      "url": "https://doi.org/10.1093/isd/ixag045",
+      "title": "A genome-based framework for the insect tree of life reveals contrasting profiles of phylogenomic conflict",
+      "url": "https://doi.org/10.1093/isd/ixag057",
       "source": "Insect Systematics and Diversity",
       "sourceId": "insect-systematics-diversity",
       "published": "2026-11-05",
       "areas": [
+        "Insect biology & behaviour",
         "Taxonomy & biodiversity recording"
       ],
       "region": "global",
@@ -1583,7 +1640,7 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1093/isd/ixag045"
+      "doi": "10.1093/isd/ixag057"
     },
     {
       "id": "auto-dc5d07c8ba13a313",
@@ -1606,15 +1663,15 @@
       "doi": "10.1093/ee/nvag104"
     },
     {
-      "id": "auto-3b85e8c31f3b880a",
+      "id": "auto-675a9d05644dd78f",
       "kind": "research",
-      "title": "Phylogeography of Scymnus posticalis (Coleoptera: Coccinellidae) in East Asia: genome-scale insights into Neogene divergence and geographic isolation shaping population structure",
-      "url": "https://doi.org/10.1093/isd/ixag051",
+      "title": "Micro-CT supports morphological and putative functional transformation of silk glands in Manduca sexta",
+      "url": "https://doi.org/10.1093/isd/ixag045",
       "source": "Insect Systematics and Diversity",
       "sourceId": "insect-systematics-diversity",
       "published": "2026-11-05",
       "areas": [
-        "Insect biology & behaviour"
+        "Taxonomy & biodiversity recording"
       ],
       "region": "global",
       "curated": false,
@@ -1622,7 +1679,7 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1093/isd/ixag051"
+      "doi": "10.1093/isd/ixag045"
     },
     {
       "id": "auto-c538fd244b1933e9",
@@ -1682,6 +1739,25 @@
       "doi": "10.1093/ee/nvag110"
     },
     {
+      "id": "auto-3b85e8c31f3b880a",
+      "kind": "research",
+      "title": "Phylogeography of Scymnus posticalis (Coleoptera: Coccinellidae) in East Asia: genome-scale insights into Neogene divergence and geographic isolation shaping population structure",
+      "url": "https://doi.org/10.1093/isd/ixag051",
+      "source": "Insect Systematics and Diversity",
+      "sourceId": "insect-systematics-diversity",
+      "published": "2026-11-05",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1093/isd/ixag051"
+    },
+    {
       "id": "auto-5bde3d66e4f5519e",
       "kind": "research",
       "title": "Special collection: Environmental regulation of insect development",
@@ -1699,24 +1775,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/phen.70071"
-    },
-    {
-      "id": "auto-81a483ca000eb432",
-      "kind": "news",
-      "title": "Eight Months in One Place: A Window for Spotted Lanternfly Management",
-      "url": "https://entomologytoday.org/2026/11/05/eight-months-egg-stage-spotted-lanternfly-management",
-      "source": "Entomology Today · Entomological Society of America",
-      "sourceId": "entomology-today",
-      "published": "2026-11-05",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2
     },
     {
       "id": "auto-c9e04680272bd575",
@@ -1756,6 +1814,24 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/icad.70162"
+    },
+    {
+      "id": "auto-81a483ca000eb432",
+      "kind": "news",
+      "title": "Eight Months in One Place: A Window for Spotted Lanternfly Management",
+      "url": "https://entomologytoday.org/2026/11/05/eight-months-egg-stage-spotted-lanternfly-management",
+      "source": "Entomology Today · Entomological Society of America",
+      "sourceId": "entomology-today",
+      "published": "2026-11-05",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2
     },
     {
       "id": "auto-abc4feae894c2ea7",
@@ -1806,24 +1882,6 @@
       "published": "2026-11-04",
       "areas": [
         "Ecology & conservation"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2
-    },
-    {
-      "id": "auto-b776b26e250eb708",
-      "kind": "news",
-      "title": "Science for Public Service: How One Entomologist Found Her Calling in Extension",
-      "url": "https://entomologytoday.org/2026/11/04/science-public-service-entomologist-extension-sara-salgado-macdonald-standout-early-career-professional",
-      "source": "Entomology Today · Entomological Society of America",
-      "sourceId": "entomology-today",
-      "published": "2026-11-04",
-      "areas": [
-        "Insect biology & behaviour"
       ],
       "region": "global",
       "curated": false,
@@ -2114,25 +2172,6 @@
       "contentChecksVersion": 2
     },
     {
-      "id": "auto-6d9dc5d1a8cbe4f7",
-      "kind": "research",
-      "title": "Potential range shifts of the morphotypes within the Anastrepha fraterculus complex (Diptera: Tephritidae): Implications under climate change scenarios",
-      "url": "https://doi.org/10.1111/afe.70093",
-      "source": "Agricultural and Forest Entomology",
-      "sourceId": "agricultural-forest-entomology",
-      "published": "2026-10-15",
-      "areas": [
-        "Ecology & conservation"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/afe.70093"
-    },
-    {
       "id": "news-20261014-vietnam-ipm",
       "title": "How IPM is helping Vietnam’s tomato farmers manage invasive tomato leafminer",
       "url": "https://blog.plantwise.org/2026/10/14/how-ipm-is-helping-vietnams-tomato-farmers-manage-invasive-tomato-leafminer/",
@@ -2194,24 +2233,6 @@
         "Pollination & beneficial insects"
       ],
       "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2
-    },
-    {
-      "id": "auto-1f238c3cb6486329",
-      "kind": "news",
-      "title": "Going the extra mile: environmental data collected by citizen scientists help shape new models of UK pollinating insect trends",
-      "url": "https://appliedecologistsblog.com/2026/09/29/going-the-extra-mile-environmental-data-collected-by-citizen-scientists-help-shape-new-models-of-uk-pollinating-insect-trends",
-      "source": "The Applied Ecologist · British Ecological Society",
-      "sourceId": "applied-ecologist",
-      "published": "2026-09-29",
-      "areas": [
-        "Pollination & beneficial insects"
-      ],
-      "region": "uk",
       "curated": false,
       "summary": "",
       "why": "",
@@ -2360,25 +2381,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1093/isd/ixag041"
-    },
-    {
-      "id": "auto-d18d1b51160336fc",
-      "kind": "research",
-      "title": "Phylogeography of Amblycheila schwarzi (Coleoptera: Cicindelidae), supports the Colorado River as a leaky barrier",
-      "url": "https://doi.org/10.1093/isd/ixag036",
-      "source": "Insect Systematics and Diversity",
-      "sourceId": "insect-systematics-diversity",
-      "published": "2026-08-28",
-      "areas": [
-        "Taxonomy & biodiversity recording"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1093/isd/ixag036"
     },
     {
       "id": "news-20260826-approaches-entomology",
@@ -2536,8 +2538,8 @@
       "url": "https://www.buglife.org.uk/news/feed/",
       "homepage": "https://www.buglife.org.uk/news/",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
       "count": 9
     },
     {
@@ -2546,9 +2548,9 @@
       "url": "https://www.bumblebeeconservation.org/feed/",
       "homepage": "https://www.bumblebeeconservation.org/what-we-do/news/",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 10
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
+      "count": 9
     },
     {
       "id": "cabi",
@@ -2556,7 +2558,7 @@
       "url": "https://blog.cabi.org/feed/",
       "homepage": "https://blog.cabi.org/",
       "status": "error",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-11-08T11:56:53Z",
       "count": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2567,8 +2569,8 @@
       "url": "https://entomologytoday.org/feed/",
       "homepage": "https://entomologytoday.org/",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
       "count": 10
     },
     {
@@ -2577,7 +2579,7 @@
       "url": "https://blog.plantwise.org/feed/",
       "homepage": "https://blog.plantwise.org/",
       "status": "cached",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-11-08T11:56:53Z",
       "count": 1,
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2588,8 +2590,8 @@
       "url": "https://www.royensoc.co.uk/feed/",
       "homepage": "https://www.royensoc.co.uk/",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
       "count": 10
     },
     {
@@ -2598,9 +2600,9 @@
       "url": "https://appliedecologistsblog.com/feed/",
       "homepage": "https://appliedecologistsblog.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 1
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
+      "count": 0
     },
     {
       "id": "xerces-society",
@@ -2608,8 +2610,8 @@
       "url": "https://xerces.org/rss.xml",
       "homepage": "https://xerces.org/",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
       "count": 6
     },
     {
@@ -2618,20 +2620,19 @@
       "url": "https://api.crossref.org/journals/1461-9563/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/14619563",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 21
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
+      "count": 22
     },
     {
       "id": "biocontrol",
       "name": "BioControl",
       "url": "https://api.crossref.org/journals/1573-8248/works",
       "homepage": "https://link.springer.com/journal/10526",
-      "status": "cached",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-01T23:53:28Z",
-      "count": 6,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
+      "count": 12
     },
     {
       "id": "biological-control",
@@ -2639,8 +2640,8 @@
       "url": "https://api.crossref.org/journals/1049-9644/works",
       "homepage": "https://www.sciencedirect.com/journal/biological-control",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
       "count": 0
     },
     {
@@ -2648,20 +2649,22 @@
       "name": "Ecological Entomology",
       "url": "https://api.crossref.org/journals/1365-2311/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652311",
-      "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 35
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "environmental-entomology",
       "name": "Environmental Entomology",
       "url": "https://api.crossref.org/journals/1938-2936/works",
       "homepage": "https://academic.oup.com/ee",
-      "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 34
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "insect-conservation-diversity",
@@ -2669,7 +2672,7 @@
       "url": "https://api.crossref.org/journals/1752-4598/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/17524598",
       "status": "cached",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-01T23:53:28Z",
       "count": 6,
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -2680,7 +2683,7 @@
       "url": "https://api.crossref.org/journals/1365-2583/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652583",
       "status": "cached",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-01T23:53:28Z",
       "count": 6,
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -2690,10 +2693,11 @@
       "name": "Insect Science",
       "url": "https://api.crossref.org/journals/1744-7917/works",
       "homepage": "https://onlinelibrary.wiley.com/journal/17447917",
-      "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 35
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "insect-systematics-diversity",
@@ -2701,49 +2705,53 @@
       "url": "https://api.crossref.org/journals/2399-3421/works",
       "homepage": "https://academic.oup.com/isd",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 20
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
+      "count": 21
     },
     {
       "id": "journal-economic-entomology",
       "name": "Journal of Economic Entomology",
       "url": "https://api.crossref.org/journals/1938-291X/works",
       "homepage": "https://academic.oup.com/jee",
-      "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 35
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "journal-insect-conservation",
       "name": "Journal of Insect Conservation",
       "url": "https://api.crossref.org/journals/1572-9753/works",
       "homepage": "https://link.springer.com/journal/10841",
-      "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 35
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "journal-medical-entomology",
       "name": "Journal of Medical Entomology",
       "url": "https://api.crossref.org/journals/1938-2928/works",
       "homepage": "https://academic.oup.com/jme",
-      "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 35
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "medical-veterinary-entomology",
       "name": "Medical and Veterinary Entomology",
       "url": "https://api.crossref.org/journals/1365-2915/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652915",
-      "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-03T05:02:33Z",
-      "count": 35
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "pest-management-science",
@@ -2751,7 +2759,7 @@
       "url": "https://api.crossref.org/journals/1526-4998/works",
       "homepage": "https://scijournals.onlinelibrary.wiley.com/journal/15264998",
       "status": "cached",
-      "lastAttempt": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
       "lastSuccess": "2026-12-01T23:53:28Z",
       "count": 6,
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -2762,8 +2770,8 @@
       "url": "https://api.crossref.org/journals/1365-3032/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13653032",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
       "count": 14
     },
     {
@@ -2772,8 +2780,8 @@
       "url": "https://api.crossref.org/journals/1365-3113/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13653113",
       "status": "ok",
-      "lastAttempt": "2026-12-03T05:02:33Z",
-      "lastSuccess": "2026-12-03T05:02:33Z",
+      "lastAttempt": "2026-12-04T05:58:04Z",
+      "lastSuccess": "2026-12-04T05:58:04Z",
       "count": 12
     }
   ]
