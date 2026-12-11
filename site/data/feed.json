@@ -1,7 +1,45 @@
 {
-  "updatedAt": "2026-12-10T20:54:06Z",
-  "lastSuccessfulUpdate": "2026-12-10T20:54:06Z",
+  "updatedAt": "2026-12-11T21:58:49Z",
+  "lastSuccessfulUpdate": "2026-12-11T21:58:49Z",
   "items": [
+    {
+      "id": "auto-ed5ea83e1d11dab6",
+      "kind": "research",
+      "title": "MicroRNA regulation of antioxidant enzymes modulates the oxidative stress response in Drosophila melanogaster",
+      "url": "https://doi.org/10.1111/imb.70082",
+      "source": "Insect Molecular Biology",
+      "sourceId": "insect-molecular-biology",
+      "published": "2026-12-11",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/imb.70082"
+    },
+    {
+      "id": "auto-434d6f836036176b",
+      "kind": "research",
+      "title": "MicroRNA ‐mediated regulation of a trehalose transporter gene involved in heat resistance in the bird cherry‐oat aphid, Rhopalosiphum padi",
+      "url": "https://doi.org/10.1111/imb.70085",
+      "source": "Insect Molecular Biology",
+      "sourceId": "insect-molecular-biology",
+      "published": "2026-12-11",
+      "areas": [
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/imb.70085"
+    },
     {
       "id": "auto-b4ba5be388705beb",
       "kind": "news",
@@ -39,6 +77,44 @@
       "contentChecksVersion": 2
     },
     {
+      "id": "auto-7d98328cd5d7a623",
+      "kind": "research",
+      "title": "Species composition of thrips in response to variety and acephate in cotton fields across the southeastern United States",
+      "url": "https://doi.org/10.1093/jee/toag359",
+      "source": "Journal of Economic Entomology",
+      "sourceId": "journal-economic-entomology",
+      "published": "2026-12-10",
+      "areas": [
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1093/jee/toag359"
+    },
+    {
+      "id": "auto-017ae78013002ef1",
+      "kind": "research",
+      "title": "Amplicon sequencing uncovers geographic variations in insecticide resistance mutations of Chilo suppressalis in China",
+      "url": "https://doi.org/10.1002/ps.71562",
+      "source": "Pest Management Science",
+      "sourceId": "pest-management-science",
+      "published": "2026-12-10",
+      "areas": [
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1002/ps.71562"
+    },
+    {
       "id": "auto-da4fc88d3b23d485",
       "kind": "research",
       "title": "Trypanosomatid parasites genotypically diversify after infecting bumblebee colonies",
@@ -56,26 +132,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/een.70179"
-    },
-    {
-      "id": "auto-ae629204e2f65f9f",
-      "kind": "research",
-      "title": "Association of decline in field‐evolved resistance to pyrethrins with multigenerational selection by larvicidal juvenile hormone analogs in Aedes aegypti ( Diptera: Culicidae )",
-      "url": "https://doi.org/10.1002/ps.71583",
-      "source": "Pest Management Science",
-      "sourceId": "pest-management-science",
-      "published": "2026-12-09",
-      "areas": [
-        "Crop protection & IPM",
-        "Ecology & conservation"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1002/ps.71583"
     },
     {
       "id": "auto-7e9106a066224e83",
@@ -134,6 +190,26 @@
       "contentChecksVersion": 2
     },
     {
+      "id": "auto-ae629204e2f65f9f",
+      "kind": "research",
+      "title": "Association of decline in field‐evolved resistance to pyrethrins with multigenerational selection by larvicidal juvenile hormone analogs in Aedes aegypti ( Diptera: Culicidae )",
+      "url": "https://doi.org/10.1002/ps.71583",
+      "source": "Pest Management Science",
+      "sourceId": "pest-management-science",
+      "published": "2026-12-09",
+      "areas": [
+        "Crop protection & IPM",
+        "Ecology & conservation"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1002/ps.71583"
+    },
+    {
       "id": "auto-55b33d1bf81cf69f",
       "kind": "research",
       "title": "Effectiveness of different conditioning methods to improve host searching of commercially sold mealybug parasitoids",
@@ -170,26 +246,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/1744-7917.70393"
-    },
-    {
-      "id": "auto-22cfc095df2453c4",
-      "kind": "research",
-      "title": "Valorization of agricultural residues using Tenebrio molitor (Coleoptera: Tenebrionidae), for enhanced growth, survival, and nutritional performance",
-      "url": "https://doi.org/10.1093/jee/toag310",
-      "source": "Journal of Economic Entomology",
-      "sourceId": "journal-economic-entomology",
-      "published": "2026-12-08",
-      "areas": [
-        "Insect biology & behaviour",
-        "Crop protection & IPM"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1093/jee/toag310"
     },
     {
       "id": "auto-45eb94333de1e1cb",
@@ -268,6 +324,26 @@
       "doi": "10.1111/1744-7917.70392"
     },
     {
+      "id": "auto-22cfc095df2453c4",
+      "kind": "research",
+      "title": "Valorization of agricultural residues using Tenebrio molitor (Coleoptera: Tenebrionidae), for enhanced growth, survival, and nutritional performance",
+      "url": "https://doi.org/10.1093/jee/toag310",
+      "source": "Journal of Economic Entomology",
+      "sourceId": "journal-economic-entomology",
+      "published": "2026-12-08",
+      "areas": [
+        "Insect biology & behaviour",
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1093/jee/toag310"
+    },
+    {
       "id": "auto-188d67ec56ed32bc",
       "kind": "research",
       "title": "Molecular survey of tick‐borne pathogens in questing Rhipicephalus hibericus adults and in hosts of its immature stages at its type locality",
@@ -286,6 +362,25 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/mve.70151"
+    },
+    {
+      "id": "auto-4e537a095a3d451b",
+      "kind": "research",
+      "title": "Post‐feeding metabolic responses in immature adults of the spruce bark beetle, Ips typographus (L.)",
+      "url": "https://doi.org/10.1111/phen.70077",
+      "source": "Physiological Entomology",
+      "sourceId": "physiological-entomology",
+      "published": "2026-12-08",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/phen.70077"
     },
     {
       "id": "auto-0c5fe26b07608e7b",
@@ -308,25 +403,6 @@
       "doi": "10.1002/ps.71554"
     },
     {
-      "id": "auto-4e537a095a3d451b",
-      "kind": "research",
-      "title": "Post‐feeding metabolic responses in immature adults of the spruce bark beetle, Ips typographus (L.)",
-      "url": "https://doi.org/10.1111/phen.70077",
-      "source": "Physiological Entomology",
-      "sourceId": "physiological-entomology",
-      "published": "2026-12-08",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/phen.70077"
-    },
-    {
       "id": "auto-d86f27f979729f2e",
       "kind": "research",
       "title": "Population genetics of the biological control agent Calosoma sycophanta (Coleoptera: Carabidae) distributed in Pinus brutia Ten. forests of the Mediterranean Region in Türkiye based on mtDNA sequences",
@@ -346,63 +422,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/afe.70104"
-    },
-    {
-      "id": "auto-f5b989e4a886861c",
-      "kind": "research",
-      "title": "Karyotype evolution of angel insects ( Zoraptera )",
-      "url": "https://doi.org/10.1111/imb.70083",
-      "source": "Insect Molecular Biology",
-      "sourceId": "insect-molecular-biology",
-      "published": "2026-12-07",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/imb.70083"
-    },
-    {
-      "id": "auto-67735d1a6ab96adc",
-      "kind": "research",
-      "title": "Horizontally and vertically transmitted RNA viruses elicit different small interfering RNA responses in Queensland fruit fly, Bactrocera tryoni",
-      "url": "https://doi.org/10.1111/imb.70081",
-      "source": "Insect Molecular Biology",
-      "sourceId": "insect-molecular-biology",
-      "published": "2026-12-07",
-      "areas": [
-        "Crop protection & IPM"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/imb.70081"
-    },
-    {
-      "id": "auto-8df544b796a098d0",
-      "kind": "research",
-      "title": "Using thyme essential oil for on-host control of northern fowl mites",
-      "url": "https://doi.org/10.1093/jee/toag360",
-      "source": "Journal of Economic Entomology",
-      "sourceId": "journal-economic-entomology",
-      "published": "2026-12-07",
-      "areas": [
-        "Crop protection & IPM"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1093/jee/toag360"
     },
     {
       "id": "auto-4263b3d5fb2a4555",
@@ -444,15 +463,15 @@
       "doi": "10.1111/een.70167"
     },
     {
-      "id": "auto-85a8f5a7e257acda",
+      "id": "auto-f5b989e4a886861c",
       "kind": "research",
-      "title": "Honey bee colony losses, associated causes, and their economic impacts during the 2022–2023 active apicultural season in Taita Taveta County, Kenya",
-      "url": "https://doi.org/10.1093/jee/toag340",
-      "source": "Journal of Economic Entomology",
-      "sourceId": "journal-economic-entomology",
+      "title": "Karyotype evolution of angel insects ( Zoraptera )",
+      "url": "https://doi.org/10.1111/imb.70083",
+      "source": "Insect Molecular Biology",
+      "sourceId": "insect-molecular-biology",
       "published": "2026-12-07",
       "areas": [
-        "Pollination & beneficial insects"
+        "Insect biology & behaviour"
       ],
       "region": "global",
       "curated": false,
@@ -460,7 +479,26 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1093/jee/toag340"
+      "doi": "10.1111/imb.70083"
+    },
+    {
+      "id": "auto-8df544b796a098d0",
+      "kind": "research",
+      "title": "Using thyme essential oil for on-host control of northern fowl mites",
+      "url": "https://doi.org/10.1093/jee/toag360",
+      "source": "Journal of Economic Entomology",
+      "sourceId": "journal-economic-entomology",
+      "published": "2026-12-07",
+      "areas": [
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1093/jee/toag360"
     },
     {
       "id": "auto-e0cb237b71f7917a",
@@ -482,12 +520,12 @@
       "doi": "10.1111/mve.70149"
     },
     {
-      "id": "auto-e4f02d883faa16df",
+      "id": "auto-67735d1a6ab96adc",
       "kind": "research",
-      "title": "Service crops for protection against multiple insect pests in sugar beet during crop establishment",
-      "url": "https://doi.org/10.1002/ps.71552",
-      "source": "Pest Management Science",
-      "sourceId": "pest-management-science",
+      "title": "Horizontally and vertically transmitted RNA viruses elicit different small interfering RNA responses in Queensland fruit fly, Bactrocera tryoni",
+      "url": "https://doi.org/10.1111/imb.70081",
+      "source": "Insect Molecular Biology",
+      "sourceId": "insect-molecular-biology",
       "published": "2026-12-07",
       "areas": [
         "Crop protection & IPM"
@@ -498,7 +536,26 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1002/ps.71552"
+      "doi": "10.1111/imb.70081"
+    },
+    {
+      "id": "auto-85a8f5a7e257acda",
+      "kind": "research",
+      "title": "Honey bee colony losses, associated causes, and their economic impacts during the 2022–2023 active apicultural season in Taita Taveta County, Kenya",
+      "url": "https://doi.org/10.1093/jee/toag340",
+      "source": "Journal of Economic Entomology",
+      "sourceId": "journal-economic-entomology",
+      "published": "2026-12-07",
+      "areas": [
+        "Pollination & beneficial insects"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1093/jee/toag340"
     },
     {
       "id": "auto-990aa3e0aaa3625f",
@@ -520,10 +577,10 @@
       "doi": "10.1111/mve.70148"
     },
     {
-      "id": "auto-1c63ef1215e2a9ef",
+      "id": "auto-e4f02d883faa16df",
       "kind": "research",
-      "title": "The ABC transporter gene NlugABCG10 maintains survival and lipid homeostasis in the brown planthopper and represents a potential RNAi target for pest management",
-      "url": "https://doi.org/10.1002/ps.71533",
+      "title": "Service crops for protection against multiple insect pests in sugar beet during crop establishment",
+      "url": "https://doi.org/10.1002/ps.71552",
       "source": "Pest Management Science",
       "sourceId": "pest-management-science",
       "published": "2026-12-07",
@@ -536,7 +593,7 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1002/ps.71533"
+      "doi": "10.1002/ps.71552"
     },
     {
       "id": "auto-6aa373ef277fa2de",
@@ -556,6 +613,25 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/mve.70152"
+    },
+    {
+      "id": "auto-1c63ef1215e2a9ef",
+      "kind": "research",
+      "title": "The ABC transporter gene NlugABCG10 maintains survival and lipid homeostasis in the brown planthopper and represents a potential RNAi target for pest management",
+      "url": "https://doi.org/10.1002/ps.71533",
+      "source": "Pest Management Science",
+      "sourceId": "pest-management-science",
+      "published": "2026-12-07",
+      "areas": [
+        "Crop protection & IPM"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1002/ps.71533"
     },
     {
       "id": "auto-270e9f9a5e7040f7",
@@ -652,26 +728,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1002/ps.71544"
-    },
-    {
-      "id": "auto-03d8aa2f61cbac26",
-      "kind": "research",
-      "title": "Insect pest community structure in Bt and non‐Bt soybean cropping systems in Northwestern Argentina",
-      "url": "https://doi.org/10.1002/ps.71559",
-      "source": "Pest Management Science",
-      "sourceId": "pest-management-science",
-      "published": "2026-12-06",
-      "areas": [
-        "Crop protection & IPM",
-        "Ecology & conservation"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1002/ps.71559"
     },
     {
       "id": "auto-e5324051542c4eef",
@@ -825,25 +881,6 @@
       "doi": "10.1111/1744-7917.70402"
     },
     {
-      "id": "auto-78fdd1cfe27b981c",
-      "kind": "research",
-      "title": "Transcriptomic and biochemical evidence for enhanced antioxidant and detoxification capacity during worker‐to‐ergatoid differentiation in Reticulitermes chinensis",
-      "url": "https://doi.org/10.1111/imb.70077",
-      "source": "Insect Molecular Biology",
-      "sourceId": "insect-molecular-biology",
-      "published": "2026-12-02",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/imb.70077"
-    },
-    {
       "id": "auto-4ac8dbb5d8e2d423",
       "kind": "research",
       "title": "Revising the classification of the Melectini ( Hymenoptera: Apidae ) in light of phylogenomic evidence, with a key to the genera",
@@ -880,6 +917,25 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1111/afe.70097"
+    },
+    {
+      "id": "auto-78fdd1cfe27b981c",
+      "kind": "research",
+      "title": "Transcriptomic and biochemical evidence for enhanced antioxidant and detoxification capacity during worker‐to‐ergatoid differentiation in Reticulitermes chinensis",
+      "url": "https://doi.org/10.1111/imb.70077",
+      "source": "Insect Molecular Biology",
+      "sourceId": "insect-molecular-biology",
+      "published": "2026-12-02",
+      "areas": [
+        "Insect biology & behaviour"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1111/imb.70077"
     },
     {
       "id": "auto-236610d10bd9bef6",
@@ -1108,25 +1164,6 @@
       "doi": "10.1111/een.70175"
     },
     {
-      "id": "auto-231f11e3453102fb",
-      "kind": "research",
-      "title": "DcPIPLCε1 is required for the fecundity improvement of Diaphorina citri induced by Candidatus Liberibacter asiaticus",
-      "url": "https://doi.org/10.1111/imb.70080",
-      "source": "Insect Molecular Biology",
-      "sourceId": "insect-molecular-biology",
-      "published": "2026-11-26",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/imb.70080"
-    },
-    {
       "id": "auto-0d0bb63471aef8a7",
       "kind": "research",
       "title": "Obituary: Prof. Dr. Josef “Sepp” Settele (1961–2026)",
@@ -1185,15 +1222,15 @@
       "doi": "10.1111/afe.70099"
     },
     {
-      "id": "auto-d9f09baa9d36e4e7",
+      "id": "auto-231f11e3453102fb",
       "kind": "research",
-      "title": "Desiccation pretreatment enhances pirimiphos-methyl tolerance in Rhyzopertha dominica (Coleoptera: Bostrichidae) and is associated with antioxidant defense activation",
-      "url": "https://doi.org/10.1093/jee/toag349",
-      "source": "Journal of Economic Entomology",
-      "sourceId": "journal-economic-entomology",
-      "published": "2026-11-24",
+      "title": "DcPIPLCε1 is required for the fecundity improvement of Diaphorina citri induced by Candidatus Liberibacter asiaticus",
+      "url": "https://doi.org/10.1111/imb.70080",
+      "source": "Insect Molecular Biology",
+      "sourceId": "insect-molecular-biology",
+      "published": "2026-11-26",
       "areas": [
-        "Crop protection & IPM"
+        "Insect biology & behaviour"
       ],
       "region": "global",
       "curated": false,
@@ -1201,7 +1238,7 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1093/jee/toag349"
+      "doi": "10.1111/imb.70080"
     },
     {
       "id": "auto-12702ba4f445f7af",
@@ -1224,15 +1261,15 @@
       "doi": "10.1111/afe.70096"
     },
     {
-      "id": "auto-a4b114bb75005bd8",
+      "id": "auto-d9f09baa9d36e4e7",
       "kind": "research",
-      "title": "An interrupted development model and web application for predicting timing of Megachile rotundata emergence for synchronization with peak floral bloom",
-      "url": "https://doi.org/10.1093/jee/toag351",
+      "title": "Desiccation pretreatment enhances pirimiphos-methyl tolerance in Rhyzopertha dominica (Coleoptera: Bostrichidae) and is associated with antioxidant defense activation",
+      "url": "https://doi.org/10.1093/jee/toag349",
       "source": "Journal of Economic Entomology",
       "sourceId": "journal-economic-entomology",
       "published": "2026-11-24",
       "areas": [
-        "Insect biology & behaviour"
+        "Crop protection & IPM"
       ],
       "region": "global",
       "curated": false,
@@ -1240,7 +1277,7 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
-      "doi": "10.1093/jee/toag351"
+      "doi": "10.1093/jee/toag349"
     },
     {
       "id": "auto-bd0ed3fe0156d591",
@@ -1428,25 +1465,6 @@
       "contentChecksVersion": 2
     },
     {
-      "id": "auto-ca7ca4902b5651e7",
-      "kind": "research",
-      "title": "Functional characterization of CpunOR39 reveals oviposition‐attractive volatiles in Conogethes punctiferalis (Lepidoptera: Crambidae)",
-      "url": "https://doi.org/10.1111/imb.70079",
-      "source": "Insect Molecular Biology",
-      "sourceId": "insect-molecular-biology",
-      "published": "2026-11-16",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/imb.70079"
-    },
-    {
       "id": "auto-3445f688f983ff8a",
       "kind": "news",
       "title": "Securing the future for UK pollinators: Preparing against the threat of invasive species",
@@ -1463,25 +1481,6 @@
       "why": "",
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2
-    },
-    {
-      "id": "auto-a48b1eb6fd1c0f21",
-      "kind": "research",
-      "title": "Study on the damage mechanism of chromium exposure to silkworm midgut based on Ca 2+ homeostasis",
-      "url": "https://doi.org/10.1111/imb.70078",
-      "source": "Insect Molecular Biology",
-      "sourceId": "insect-molecular-biology",
-      "published": "2026-11-16",
-      "areas": [
-        "Insect biology & behaviour"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1111/imb.70078"
     },
     {
       "id": "auto-24e33f1e193c45a3",
@@ -1733,6 +1732,25 @@
       "doi": "10.1093/jme/tjag168"
     },
     {
+      "id": "auto-d92caced0e777719",
+      "kind": "research",
+      "title": "Reviewers for Journal of Medical Entomology (November 2025–October 2026)",
+      "url": "https://doi.org/10.1093/jme/tjag192",
+      "source": "Journal of Medical Entomology",
+      "sourceId": "journal-medical-entomology",
+      "published": "2026-11-06",
+      "areas": [
+        "Vectors & veterinary entomology"
+      ],
+      "region": "global",
+      "curated": false,
+      "summary": "",
+      "why": "",
+      "tagMethod": "automatic-keywords",
+      "contentChecksVersion": 2,
+      "doi": "10.1093/jme/tjag192"
+    },
+    {
       "id": "auto-cf57f0fcc281cc6f",
       "kind": "research",
       "title": "Field video recording reveals how temperature and season influence Culex quinquefasciatus (Diptera: Culicidae) oviposition activity",
@@ -1750,25 +1768,6 @@
       "tagMethod": "automatic-keywords",
       "contentChecksVersion": 2,
       "doi": "10.1093/jme/tjag186"
-    },
-    {
-      "id": "auto-c2203da310be6a8a",
-      "kind": "research",
-      "title": "Efficacy of residential washers and dryers in killing all 3 life stages of Amblyomma americanum (Acari: Ixodidae)",
-      "url": "https://doi.org/10.1093/jme/tjag179",
-      "source": "Journal of Medical Entomology",
-      "sourceId": "journal-medical-entomology",
-      "published": "2026-11-06",
-      "areas": [
-        "Vectors & veterinary entomology"
-      ],
-      "region": "global",
-      "curated": false,
-      "summary": "",
-      "why": "",
-      "tagMethod": "automatic-keywords",
-      "contentChecksVersion": 2,
-      "doi": "10.1093/jme/tjag179"
     },
     {
       "id": "auto-f67da32fe68db026",
@@ -2538,8 +2537,8 @@
       "url": "https://www.buglife.org.uk/news/feed/",
       "homepage": "https://www.buglife.org.uk/news/",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 9
     },
     {
@@ -2548,9 +2547,9 @@
       "url": "https://www.bumblebeeconservation.org/feed/",
       "homepage": "https://www.bumblebeeconservation.org/what-we-do/news/",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
-      "count": 9
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 8
     },
     {
       "id": "cabi",
@@ -2558,7 +2557,7 @@
       "url": "https://blog.cabi.org/feed/",
       "homepage": "https://blog.cabi.org/",
       "status": "error",
-      "lastAttempt": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
       "lastSuccess": "2026-11-08T11:56:53Z",
       "count": 0,
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2569,8 +2568,8 @@
       "url": "https://entomologytoday.org/feed/",
       "homepage": "https://entomologytoday.org/",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 10
     },
     {
@@ -2579,7 +2578,7 @@
       "url": "https://blog.plantwise.org/feed/",
       "homepage": "https://blog.plantwise.org/",
       "status": "cached",
-      "lastAttempt": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
       "lastSuccess": "2026-11-08T11:56:53Z",
       "count": 1,
       "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -2590,8 +2589,8 @@
       "url": "https://www.royensoc.co.uk/feed/",
       "homepage": "https://www.royensoc.co.uk/",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 10
     },
     {
@@ -2600,8 +2599,8 @@
       "url": "https://appliedecologistsblog.com/feed/",
       "homepage": "https://appliedecologistsblog.com/",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 0
     },
     {
@@ -2610,8 +2609,8 @@
       "url": "https://xerces.org/rss.xml",
       "homepage": "https://xerces.org/",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 6
     },
     {
@@ -2620,9 +2619,9 @@
       "url": "https://api.crossref.org/journals/1461-9563/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/14619563",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
-      "count": 24
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 23
     },
     {
       "id": "biocontrol",
@@ -2630,9 +2629,9 @@
       "url": "https://api.crossref.org/journals/1573-8248/works",
       "homepage": "https://link.springer.com/journal/10526",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
-      "count": 13
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 12
     },
     {
       "id": "biological-control",
@@ -2640,8 +2639,8 @@
       "url": "https://api.crossref.org/journals/1049-9644/works",
       "homepage": "https://www.sciencedirect.com/journal/biological-control",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 0
     },
     {
@@ -2650,8 +2649,8 @@
       "url": "https://api.crossref.org/journals/1365-2311/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652311",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 35
     },
     {
@@ -2659,11 +2658,10 @@
       "name": "Environmental Entomology",
       "url": "https://api.crossref.org/journals/1938-2936/works",
       "homepage": "https://academic.oup.com/ee",
-      "status": "cached",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T13:25:48Z",
-      "count": 6,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 35
     },
     {
       "id": "insect-conservation-diversity",
@@ -2671,8 +2669,8 @@
       "url": "https://api.crossref.org/journals/1752-4598/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/17524598",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 35
     },
     {
@@ -2681,9 +2679,9 @@
       "url": "https://api.crossref.org/journals/1365-2583/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652583",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
-      "count": 22
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 24
     },
     {
       "id": "insect-science",
@@ -2691,8 +2689,8 @@
       "url": "https://api.crossref.org/journals/1744-7917/works",
       "homepage": "https://onlinelibrary.wiley.com/journal/17447917",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 35
     },
     {
@@ -2700,21 +2698,21 @@
       "name": "Insect Systematics and Diversity",
       "url": "https://api.crossref.org/journals/2399-3421/works",
       "homepage": "https://academic.oup.com/isd",
-      "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
+      "status": "cached",
+      "lastAttempt": "2026-12-11T21:58:49Z",
       "lastSuccess": "2026-12-10T20:54:06Z",
-      "count": 22
+      "count": 6,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "journal-economic-entomology",
       "name": "Journal of Economic Entomology",
       "url": "https://api.crossref.org/journals/1938-291X/works",
       "homepage": "https://academic.oup.com/jee",
-      "status": "cached",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-09T18:58:40Z",
-      "count": 6,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 35
     },
     {
       "id": "journal-insect-conservation",
@@ -2722,7 +2720,7 @@
       "url": "https://api.crossref.org/journals/1572-9753/works",
       "homepage": "https://link.springer.com/journal/10841",
       "status": "cached",
-      "lastAttempt": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
       "lastSuccess": "2026-12-06T14:26:17Z",
       "count": 6,
       "error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -2732,22 +2730,20 @@
       "name": "Journal of Medical Entomology",
       "url": "https://api.crossref.org/journals/1938-2928/works",
       "homepage": "https://academic.oup.com/jme",
-      "status": "cached",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-09T18:58:40Z",
-      "count": 6,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 35
     },
     {
       "id": "medical-veterinary-entomology",
       "name": "Medical and Veterinary Entomology",
       "url": "https://api.crossref.org/journals/1365-2915/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13652915",
-      "status": "cached",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T13:25:48Z",
-      "count": 6,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 35
     },
     {
       "id": "pest-management-science",
@@ -2755,9 +2751,9 @@
       "url": "https://api.crossref.org/journals/1526-4998/works",
       "homepage": "https://scijournals.onlinelibrary.wiley.com/journal/15264998",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
-      "count": 9
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
+      "count": 10
     },
     {
       "id": "physiological-entomology",
@@ -2765,8 +2761,8 @@
       "url": "https://api.crossref.org/journals/1365-3032/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13653032",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 16
     },
     {
@@ -2775,8 +2771,8 @@
       "url": "https://api.crossref.org/journals/1365-3113/works",
       "homepage": "https://resjournals.onlinelibrary.wiley.com/journal/13653113",
       "status": "ok",
-      "lastAttempt": "2026-12-10T20:54:06Z",
-      "lastSuccess": "2026-12-10T20:54:06Z",
+      "lastAttempt": "2026-12-11T21:58:49Z",
+      "lastSuccess": "2026-12-11T21:58:49Z",
       "count": 14
     }
   ]
